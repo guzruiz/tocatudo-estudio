@@ -31,8 +31,8 @@ As funções que dependem do servidor (contas, letra e harmonia com IA, voz cant
 | `assets/tocastudio-sons.js` | sons dos instrumentos |
 | `assets/estudio/` | processos em segundo plano, sons gravados e ONNX Runtime |
 
-## Direitos
+## Licença
 
-© TOCATU, um projeto da Torremundi Digital & IA. Todos os direitos reservados, exceto as peças de terceiros (ONNX Runtime, Spleeter, FluidR3_GM e lamejs), que seguem as licenças em [`assets/estudio/LICENCAS.txt`](assets/estudio/LICENCAS.txt).
+O código próprio deste repositório está sob a licença MIT, ver [LICENSE](LICENSE). © TOCATU, um projeto da Torremundi Digital & IA. As peças de terceiros (ONNX Runtime, Spleeter, FluidR3_GM e lamejs) seguem as licenças em [`assets/estudio/LICENCAS.txt`](assets/estudio/LICENCAS.txt).
 
 As fontes Fredoka e Space Grotesk seguem a SIL Open Font License 1.1.
